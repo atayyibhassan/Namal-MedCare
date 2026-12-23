@@ -1,0 +1,27 @@
+{
+  "medicine_forms": [
+    "Tablet",
+    "Capsule",
+    "Syrup",
+    "Injection",
+    "Ointment",
+    "Drops",
+    "Inhaler"
+  ],
+  "patient_categories": [
+    "Student",
+    "Faculty",
+    "Staff"
+  ],
+  "referral_destinations": [
+    "DHQ Hospital Mianwali",
+    "Namal Wellness Centre",
+    "District Emergency Rescue 1122",
+    "External Specialist Clinic"
+  ],
+  "expiry_warning_days": 30,
+  "reg_no_pattern": "^[A-Za-z0-9\\-/]{3,32}$",
+  "emp_id_pattern": "^[A-Za-z0-9\\-/]{3,32}$",
+  "assistant_can_record_visit": true,
+  "last_backup_at": null
+}

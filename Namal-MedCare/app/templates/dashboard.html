@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namal-MedCare — Campus Medical Unit</title>
+  <link rel="icon" type="image/png" href="/static/img/namal_logo.png" />
+  <link rel="stylesheet" href="/static/css/style.css?v=3" />
+</head>
+<body class="app-body" data-role="{{ user.role }}">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-cluster">
+        <img src="/static/img/namal_logo.png" alt="Namal University Logo" class="topbar-logo" />
+        <div>
+          <div class="brand-name">Namal-MedCare</div>
+          <div class="brand-sub">Namal University, Mianwali · Medical Unit</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="user-pill">
+          <span class="user-name">{{ user.full_name }}</span>
+          <span class="role-badge role-{{ user.role }}">{{ user.role | title }}</span>
+        </div>
+        <button id="logoutBtn" class="btn btn-outline-light" type="button">Sign Out</button>
+      </div>
+    </div>
+
+    <nav class="tabbar" id="mainTabs" aria-label="Primary Navigation"></nav>
+  </header>
+
+  <main class="main-container">
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+    <div id="tabContent" class="tab-content"></div>
+  </main>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <button id="modalClose" class="btn-icon" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    window.NMC_USER = {
+      user_id: "{{ user.user_id }}",
+      username: "{{ user.username }}",
+      full_name: "{{ user.full_name }}",
+      role: "{{ user.role }}"
+    };
+  </script>
+  <script src="/static/js/app.js?v=3"></script>
+</body>
+</html>

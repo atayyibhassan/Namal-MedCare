@@ -1,0 +1,41 @@
+[
+  {
+    "id": "usr_admin_01",
+    "username": "admin",
+    "full_name": "System Administrator",
+    "role": "admin",
+    "password_hash": "09bbcd684a1408ea8569fc8cb780368b$6WCuFOTy+ZJNIQ7y5l6GkYf2F7yOOFFpYw2tI7P0GY8=",
+    "active": true,
+    "failed_attempts": 0,
+    "locked_until": null,
+    "created_at": "2026-12-13T14:18:01.142724+00:00",
+    "updated_at": "2026-12-13T14:18:01.142724+00:00",
+    "last_login_at": "2026-12-23T18:17:10.520810+00:00"
+  },
+  {
+    "id": "usr_doc_01",
+    "username": "doctor",
+    "full_name": "Dr. Rabia Zafar",
+    "role": "doctor",
+    "password_hash": "0ee8708f33020ce48e5415a74daf83cc$fz/OXe0nJaRIInQehyaXH3qFIRuXNYTNcAEzgXgyobI=",
+    "active": true,
+    "failed_attempts": 0,
+    "locked_until": null,
+    "created_at": "2026-12-13T14:18:01.142724+00:00",
+    "updated_at": "2026-12-13T14:18:01.142724+00:00",
+    "last_login_at": "2026-12-23T12:25:57.869539+00:00"
+  },
+  {
+    "id": "usr_asst_01",
+    "username": "assistant",
+    "full_name": "Medical Unit Assistant",
+    "role": "assistant",
+    "password_hash": "8a777e568f47bef8b57968129bc095fc$Ju1RxLG6jNzzKhCnXfgEg45R6vVPPXoDw83bMc/SO30=",
+    "active": true,
+    "failed_attempts": 0,
+    "locked_until": null,
+    "created_at": "2026-12-13T14:18:01.142724+00:00",
+    "updated_at": "2026-12-13T14:18:01.142724+00:00",
+    "last_login_at": "2026-12-16T06:44:31.466208+00:00"
+  }
+]
